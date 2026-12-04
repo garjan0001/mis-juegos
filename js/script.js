@@ -513,22 +513,33 @@ document.addEventListener('keydown', function(e) {
 // ============================================
 function actualizarEstadisticas() {
     const total = juegosFiltrados.length;
-    
-    const prestados = juegosFiltrados.filter(j => j.prestadoA && j.prestadoA.trim() !== '').length;
+
+    const prestados = juegosFiltrados.filter(j => {
+        const tienePrestadoA = j.prestadoA && String(j.prestadoA).trim() !== '';
+        const tienePrestadoGuion = j.prestado_a && String(j.prestado_a).trim() !== '';
+        const estadoPrestado = j.estado_filtro === 'Prestado' || j.prestado === true;
+        return tienePrestadoA || tienePrestadoGuion || estadoPrestado;
+    }).length;
+
     const completados = juegosFiltrados.filter(j => j.estado_filtro === 'Completado').length;
     const jugando = juegosFiltrados.filter(j => j.estado_filtro === 'Jugando').length;
     const pendientes = juegosFiltrados.filter(j => j.estado_filtro === 'Pendiente').length;
-    
-    const progresoTotal = juegosFiltrados.reduce((sum, j) => sum + (j.progreso || 0), 0);
-    const progresoMedio = total > 0 ? Math.round(progresoTotal / total) : 0;
+
+    // Porcentaje de juegos completados (si tu JSON tuviera un campo numérico j.progreso, usa ese como respaldo)
+    const tieneCampoProgreso = juegosFiltrados.some(j => typeof j.progreso === 'number');
+    const progresoMedio = total > 0
+        ? (tieneCampoProgreso
+            ? Math.round(juegosFiltrados.reduce((sum, j) => sum + (j.progreso || 0), 0) / total)
+            : Math.round((completados / total) * 100))
+        : 0;
 
     totalJuegosEl.textContent = total;
     completadosEl.textContent = completados;
     jugandoEl.textContent = jugando;
     pendientesEl.textContent = pendientes;
     prestadosEl.textContent = prestados;
-    progresoMedioEl.textContent = total > 0 ? `${progresoMedio}%` : '--';
-    
+    progresoMedioEl.textContent = total > 0 ? `${progresoMedio}%` : '0%';
+
     const maxValor = Math.max(completados, jugando, pendientes, prestados, 1);
     barCompletados.style.width = `${(completados / maxValor) * 100}%`;
     barJugando.style.width = `${(jugando / maxValor) * 100}%`;
@@ -539,7 +550,7 @@ function actualizarEstadisticas() {
     barPendientesText.textContent = pendientes;
     barPrestadosText.textContent = prestados;
 
-    // 1. Suma total (ya lo tienes, asegúrate de que quede así)
+    // 1. Suma total
     const valorTotal = juegosFiltrados.reduce((sum, j) => sum + (parseFloat(j.precio) || 0), 0);
     const valorTotalEl = document.getElementById('valor-total');
     if (valorTotalEl) {
@@ -548,7 +559,7 @@ function actualizarEstadisticas() {
             currency: 'EUR'
         });
     }
-    
+
     // 2. Podio dinámico de los 3 juegos más valiosos
     const podioEl = document.getElementById('podio-juegos');
     if (podioEl) {
@@ -556,9 +567,9 @@ function actualizarEstadisticas() {
             .filter(j => (parseFloat(j.precio) || 0) > 0)
             .sort((a, b) => (parseFloat(b.precio) || 0) - (parseFloat(a.precio) || 0))
             .slice(0, 3);
-    
+
         const medallas = ['🥇', '🥈', '🥉'];
-    
+
         if (top3.length === 0) {
             podioEl.innerHTML = '<li class="podio-vacio">Sin precios registrados</li>';
         } else {
@@ -569,7 +580,7 @@ function actualizarEstadisticas() {
                 });
                 return `
                     <li class="podio-item">
-                        <span class="podio-titulo">${medallas[idx]} <strong>${juego.titulo}</strong> <small>(${juego.plataforma})</small></span>
+                        <span class="podio-titulo">${medallas[idx]} <strong>${escapeHtml(juego.titulo)}</strong> <small>(${escapeHtml(juego.plataforma || '')})</small></span>
                         <span class="podio-precio">${precioFormateado}</span>
                     </li>
                 `;
@@ -577,9 +588,8 @@ function actualizarEstadisticas() {
         }
     }
 
-    
     const headerSub = document.getElementById('total-juegos-header');
-    if (headerSub) headerSub.textContent = `${total} juegos · ${new Set(juegos.map(j => j.plataforma)).size} plataformas`;
+    if (headerSub) headerSub.textContent = `${juegos.length} juegos · ${new Set(juegos.map(j => j.plataforma).filter(Boolean)).size} plataformas`;
 }
 
 // ============================================
