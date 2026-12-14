@@ -16,7 +16,7 @@
       "images/ps1/Gran-Turismo-back.jpeg",
       "images/ps1/Gran-Turismo-side.jpeg"
     ],
-    "precio": 12.66
+    "precio": 12.49
   },
   {
     "id": 2,
@@ -53,7 +53,7 @@
       "images/ps1/Parasite_Eve_2-back-.jpeg",
       "images/ps1/Parasite_Eve_2-inside-.jpeg"
     ],
-    "precio": 61.8
+    "precio": 61.4
   },
   {
     "id": 4,
@@ -91,7 +91,7 @@
       "images/ps1/Hescules_Disney-ack-.jpeg",
       "images/ps1/Hescules_Disney-side.jpeg"
     ],
-    "precio": 26.97
+    "precio": 28.26
   },
   {
     "id": 6,
@@ -146,7 +146,7 @@
       "images/ps1/Point_Bank-inside-.jpeg",
       "images/ps1/Point_Bank-back.jpeg"
     ],
-    "precio": 21.65
+    "precio": 21.21
   },
   {
     "id": 9,
@@ -165,7 +165,7 @@
       "images/ps1/Xmen_2-back-.jpeg",
       "images/ps1/Xmen_2-side-.jpeg"
     ],
-    "precio": 10.94
+    "precio": 14.61
   },
   {
     "id": 10,
@@ -221,7 +221,7 @@
       "images/ps1/FFVII-back.jpeg",
       "images/ps1/FFVII-side.jpeg"
     ],
-    "precio": 24.67
+    "precio": 23.34
   },
   {
     "id": 13,
@@ -239,7 +239,7 @@
       "images/ps1/AIR_COMBAT-inside.jpeg",
       "images/ps1/AIR_COMBAT-back.jpeg"
     ],
-    "precio": 5.55
+    "precio": 5.38
   },
   {
     "id": 14,
@@ -258,7 +258,7 @@
       "images/ps1/TEKKEN3-back.jpeg",
       "images/ps1/TEKKEN3-side.jpeg"
     ],
-    "precio": 23.22
+    "precio": 19.15
   },
   {
     "id": 15,
@@ -278,7 +278,7 @@
       "images/ps1/FFIX-back.jpeg",
       "images/ps1/FFIX-side.jpeg"
     ],
-    "precio": 25.05
+    "precio": 25.51
   },
   {
     "id": 16,
@@ -296,7 +296,7 @@
       "images/ps1/FF_Anthology-inside.jpeg",
       "images/ps1/FF_Anthology-back.jpeg"
     ],
-    "precio": 30.57
+    "precio": 32.39
   },
   {
     "id": 17,
@@ -350,7 +350,7 @@
       "images/ps1/tombraider3-back.jpeg",
       "images/ps1/tombraider3-side.jpeg"
     ],
-    "precio": 10.69
+    "precio": 10.63
   },
   {
     "id": 20,
@@ -369,7 +369,7 @@
       "images/ps1/tombraider2-back.jpeg",
       "images/ps1/tombraider2-side.jpeg"
     ],
-    "precio": 7.44
+    "precio": 7.42
   },
   {
     "id": 21,
@@ -441,7 +441,7 @@
       "images/ps2/CAll_of_Duty_World_at_War.jpg",
       "images/ps2/CAll_of_Duty_World_at_War-back.JPEG"
     ],
-    "precio": 9.52
+    "precio": 9.72
   },
   {
     "id": 104,
@@ -459,7 +459,7 @@
       "images/ps2/Crash_Bandicoot_wrath_cortex-inside.JPEG",
       "images/ps2/Crash_Bandicoot_wrath_cortex-back.JPEG"
     ],
-    "precio": 13.31
+    "precio": 8.11
   },
   {
     "id": 105,
@@ -477,7 +477,7 @@
       "images/ps2/Crash_guerra_coco_maniaco-inside.JPEG",
       "images/ps2/Crash_guerra_coco_maniaco-back.JPEG"
     ],
-    "precio": 22.91
+    "precio": 22.9
   },
   {
     "id": 106,
@@ -513,7 +513,7 @@
       "images/ps2/DOA2-back.JPEG",
       "images/ps2/DOA2-back.JPEG"
     ],
-    "precio": 9.25
+    "precio": 8.35
   },
   {
     "id": 108,
@@ -531,7 +531,7 @@
       "images/ps2/Devil_May_cry-inside.JPEG",
       "images/ps2/Devil_May_cry-back.JPEG"
     ],
-    "precio": 12.09
+    "precio": 16.68
   },
   {
     "id": 109,
@@ -603,7 +603,7 @@
       "images/ps2/Eye_toy_Play-side.JPEG",
       "images/ps2/Eye_toy_Play-back.JPEG"
     ],
-    "precio": 3.35
+    "precio": 2.7
   },
   {
     "id": 113,
@@ -639,7 +639,7 @@
       "images/ps2/FFX-inside.JPEG",
       "images/ps2/FFX-back.JPEG"
     ],
-    "precio": 8.95
+    "precio": 9.37
   },
   {
     "id": 115,
@@ -693,7 +693,7 @@
       "images/ps2/gru-inside.JPEG",
       "images/ps2/gru-back.JPEG"
     ],
-    "precio": 48.02
+    "precio": 47.92
   },
   {
     "id": 118,
@@ -711,7 +711,7 @@
       "images/ps2/GT3-inside.JPEG",
       "images/ps2/GT3-back.JPEG"
     ],
-    "precio": 5.16
+    "precio": 4.98
   },
   {
     "id": 119,
@@ -729,7 +729,7 @@
       "images/ps2/GT4-inside.JPEG",
       "images/ps2/GT4-back.JPEG"
     ],
-    "precio": 8.32
+    "precio": 8.15
   },
   {
     "id": 120,
@@ -747,7 +747,7 @@
       "images/ps2/GTA-inside.JPEG",
       "images/ps2/GTA-back.JPEG"
     ],
-    "precio": 14.89
+    "precio": 15.35
   },
   {
     "id": 121,
@@ -765,7 +765,7 @@
       "images/ps2/kh-inside.JPEG",
       "images/ps2/kh-back.JPEG"
     ],
-    "precio": 10.93
+    "precio": 10.67
   },
   {
     "id": 122,
@@ -783,7 +783,7 @@
       "images/ps2/lego-starwar-inside.JPEG",
       "images/ps2/lego-starwar-back.JPEG"
     ],
-    "precio": 8.75
+    "precio": 8.96
   },
   {
     "id": 123,
@@ -801,7 +801,7 @@
       "images/ps2/leyenda_spyro-inside.JPEG",
       "images/ps2/leyenda_spyro-back.JPEG"
     ],
-    "precio": 27.69
+    "precio": 28.02
   },
   {
     "id": 124,
@@ -819,7 +819,7 @@
       "images/ps2/logo-indi-inside.JPEG",
       "images/ps2/lego-indi-back.JPEG"
     ],
-    "precio": 5.9
+    "precio": 5.89
   },
   {
     "id": 125,
@@ -837,7 +837,7 @@
       "images/ps2/lego-starwar2-inside.JPEG",
       "images/ps2/lego-starwar2-back.JPEG"
     ],
-    "precio": 7.59
+    "precio": 4.57
   },
   {
     "id": 126,
@@ -873,7 +873,7 @@
       "images/ps2/motogp-inside.JPEG",
       "images/ps2/motogp-back.JPEG"
     ],
-    "precio": 4.8
+    "precio": 4.9
   },
   {
     "id": 128,
@@ -891,7 +891,7 @@
       "images/ps2/MRGolf-inside.JPEG",
       "images/ps2/MRGolf-back.JPEG"
     ],
-    "precio": 3.81
+    "precio": 3.8
   },
   {
     "id": 129,
@@ -927,7 +927,7 @@
       "images/ps2/onimusha-inside.JPEG",
       "images/ps2/onimusha-back.JPEG"
     ],
-    "precio": 10.22
+    "precio": 10.64
   },
   {
     "id": 131,
@@ -1071,7 +1071,7 @@
       "images/ps2/RE4-inside.JPEG",
       "images/ps2/RE4-back.JPEG"
     ],
-    "precio": 27.16
+    "precio": 31.24
   },
   {
     "id": 140,
@@ -1089,7 +1089,7 @@
       "images/ps2/REveronica-inside.JPEG",
       "images/ps2/REveronica-back.JPEG"
     ],
-    "precio": 18.0
+    "precio": 16.97
   },
   {
     "id": 141,
@@ -1125,7 +1125,7 @@
       "images/ps2/Señor_anillos_dos_torres-inside.JPEG",
       "images/ps2/Señor_anillos_dos_torres-back.JPEG"
     ],
-    "precio": 5.52
+    "precio": 6.14
   },
   {
     "id": 143,
@@ -1161,7 +1161,7 @@
       "images/ps2/Socom-inside.JPEG",
       "images/ps2/Socom-back.JPEG"
     ],
-    "precio": 8.52
+    "precio": 8.22
   },
   {
     "id": 145,
@@ -1305,7 +1305,7 @@
       "images/ps2/StarWArs_e3-inside.JPEG",
       "images/ps2/StarWArs_e3-back.JPEG"
     ],
-    "precio": 9.1
+    "precio": 8.62
   },
   {
     "id": 153,
@@ -1359,7 +1359,7 @@
       "images/ps2/Tekken4-inside.JPEG",
       "images/ps2/Tekken4-back.JPEG"
     ],
-    "precio": 11.1
+    "precio": 7.79
   },
   {
     "id": 156,
@@ -1413,7 +1413,7 @@
       "images/ps2/Disney_think_fast-inside.JPEG",
       "images/ps2/Disney_think_fast-back.JPEG"
     ],
-    "precio": 10.7
+    "precio": 10.69
   },
   {
     "id": 159,
@@ -1449,7 +1449,7 @@
       "images/ps2/LaraCroft_angel-inside.JPEG",
       "images/ps2/LaraCroft_angel-back.JPEG"
     ],
-    "precio": 7.7
+    "precio": 7.65
   },
   {
     "id": 161,
@@ -1485,7 +1485,7 @@
       "images/ps2/juiced2-inside.JPEG",
       "images/ps2/juiced2-back.JPEG"
     ],
-    "precio": 6.29
+    "precio": 6.1
   },
   {
     "id": 163,
@@ -1539,7 +1539,7 @@
       "images/ps2/SingStar-inside.JPEG",
       "images/ps2/SingStar-back.JPEG"
     ],
-    "precio": 9.59
+    "precio": 8.88
   },
   {
     "id": 166,
@@ -1592,7 +1592,7 @@
       "images/ps2/FIFA08.JPEG",
       "images/ps2/FIFA08-back.JPEG"
     ],
-    "precio": 3.77
+    "precio": 3.6
   },
   {
     "id": 169,
@@ -1610,7 +1610,7 @@
       "images/ps2/FIFA13-inside.JPEG",
       "images/ps2/FIFA13-back.JPEG"
     ],
-    "precio": 16.2
+    "precio": 16.19
   },
   {
     "id": 170,
@@ -1628,7 +1628,7 @@
       "images/ps2/GOW2-inside.JPEG",
       "images/ps2/GOW2-back.JPEG"
     ],
-    "precio": 19.39
+    "precio": 23.23
   },
   {
     "id": 171,
@@ -1682,7 +1682,7 @@
       "images/ps2/PES5-inside.JPEG",
       "images/ps2/PES5-back.JPEG"
     ],
-    "precio": 3.78
+    "precio": 3.76
   },
   {
     "id": 174,
@@ -1772,7 +1772,7 @@
       "images/ps2/RedDeadRevolver-inside.JPEG",
       "images/ps2/RedDeadRevolver-back.JPEG"
     ],
-    "precio": 17.63
+    "precio": 15.56
   },
   {
     "id": 179,
@@ -1808,7 +1808,7 @@
       "images/ps2/SMART_TENNIS-inside.JPEG",
       "images/ps2/SMART_TENNIS-back.JPEG"
     ],
-    "precio": 5.26
+    "precio": 5.22
   },
   {
     "id": 181,
@@ -1862,7 +1862,7 @@
       "images/xbox360/call_of_duty_modern-inside.JPEG",
       "images/xbox360/call_of_duty_modern-back.JPEG"
     ],
-    "precio": 5.73
+    "precio": 6.59
   },
   {
     "id": 202,
@@ -1952,7 +1952,7 @@
       "images/ps3/FFXIII-inside.JPEG",
       "images/ps3/FFXIII-back.JPEG"
     ],
-    "precio": 3.97
+    "precio": 4.66
   },
   {
     "id": 304,
@@ -1970,7 +1970,7 @@
       "images/ps3/God_of_war_ascension-inside.JPEG",
       "images/ps3/God_of_war_ascension-back.JPEG"
     ],
-    "precio": 19.7
+    "precio": 17.66
   },
   {
     "id": 305,
@@ -2008,7 +2008,7 @@
       "images/ps3/Metal_colection-inside2.JPEG",
       "images/ps3/Metal_colection-back.JPEG"
     ],
-    "precio": 54.93
+    "precio": 56.57
   },
   {
     "id": 307,
@@ -2026,7 +2026,7 @@
       "images/ps3/NBA2k8-inside.JPEG",
       "images/ps3/NBA2k8-back.JPEG"
     ],
-    "precio": 9.19
+    "precio": 4.73
   },
   {
     "id": 308,
@@ -2044,7 +2044,7 @@
       "images/ps3/Resistance-inside.JPEG",
       "images/ps3/Resistance-back.JPEG"
     ],
-    "precio": 6.58
+    "precio": 6.63
   },
   {
     "id": 309,
@@ -2062,7 +2062,7 @@
       "images/ps3/Socom_confrontation-inside.JPEG",
       "images/ps3/Socom_confrontation-back.JPEG"
     ],
-    "precio": 3.82
+    "precio": 4.76
   },
   {
     "id": 310,
@@ -2080,7 +2080,7 @@
       "images/ps3/Bayonetta-inside.JPEG",
       "images/ps3/Bayonetta-back.JPEG"
     ],
-    "precio": 8.21
+    "precio": 7.63
   },
   {
     "id": 311,
@@ -2116,7 +2116,7 @@
       "images/ps3/f1champ-inside.JPEG",
       "images/ps3/f1champ-back.JPEG"
     ],
-    "precio": 6.03
+    "precio": 6.0
   },
   {
     "id": 313,
@@ -2170,7 +2170,7 @@
       "images/ps3/heavenly_sword-inside.JPEG",
       "images/ps3/heavenly_sword-back.JPEG"
     ],
-    "precio": 13.71
+    "precio": 11.44
   },
   {
     "id": 316,
@@ -2224,7 +2224,7 @@
       "images/ps3/killzone2-inside.JPEG",
       "images/ps3/killzone2-back.JPEG"
     ],
-    "precio": 5.85
+    "precio": 5.7
   },
   {
     "id": 319,
@@ -2242,7 +2242,7 @@
       "images/ps3/killzone3-inside.JPEG",
       "images/ps3/killzone3-back.JPEG"
     ],
-    "precio": 5.91
+    "precio": 5.63
   },
   {
     "id": 320,
@@ -2260,7 +2260,7 @@
       "images/ps3/lollipop_chainsaw-inside.JPEG",
       "images/ps3/lollipop_chainsaw-back.JPEG"
     ],
-    "precio": 51.58
+    "precio": 51.99
   },
   {
     "id": 321,
@@ -2278,7 +2278,7 @@
       "images/ps3/metal_gear4-inside.JPEG",
       "images/ps3/metal_gear4-back.JPEG"
     ],
-    "precio": 8.97
+    "precio": 8.82
   },
   {
     "id": 322,
@@ -2314,7 +2314,7 @@
       "images/ps3/Resistance2-insie.JPEG",
       "images/ps3/Resistance2-back.JPEG"
     ],
-    "precio": 6.48
+    "precio": 5.91
   },
   {
     "id": 324,
@@ -2420,7 +2420,7 @@
       "images/ps3/Resistance3-inside.JPEG",
       "images/ps3/Resistance3-back.JPEG"
     ],
-    "precio": 16.33
+    "precio": 13.62
   },
   {
     "id": 330,
@@ -2435,7 +2435,7 @@
     "imagenes": [
       "images/ps3/GT6.JPG"
     ],
-    "precio": 10.74
+    "precio": 17.47
   },
   {
     "id": 331,
@@ -2471,7 +2471,7 @@
       "images/ps3/RedDeadRendemtion-inside.JPEG",
       "images/ps3/RedDeadRendemtion-back.JPEG"
     ],
-    "precio": 5.2
+    "precio": 5.14
   },
   {
     "id": 333,
@@ -2489,7 +2489,7 @@
       "images/ps3/LANoire-inside.JPEG",
       "images/ps3/LANoire-back.JPEG"
     ],
-    "precio": 4.11
+    "precio": 3.93
   },
   {
     "id": 334,
@@ -2525,7 +2525,7 @@
       "images/ps3/Singularity-inside.JPEG",
       "images/ps3/Singularity-back.JPEG"
     ],
-    "precio": 13.05
+    "precio": 15.63
   },
   {
     "id": 336,
@@ -2597,7 +2597,7 @@
       "images/ps3/CallDutyBlackOps-inside.JPEG",
       "images/ps3/CallDutyBlackOps-back.JPEG"
     ],
-    "precio": 5.48
+    "precio": 8.99
   },
   {
     "id": 339,
@@ -2687,7 +2687,7 @@
       "images/ps3/gta5-inside.JPEG",
       "images/ps3/gta5-back.JPEG"
     ],
-    "precio": 5.18
+    "precio": 5.81
   },
   {
     "id": 344,
@@ -2705,7 +2705,7 @@
       "images/ps3/specops-inside.JPEG",
       "images/ps3/specops-back.JPEG"
     ],
-    "precio": 20.12
+    "precio": 23.18
   },
   {
     "id": 401,
@@ -2723,7 +2723,7 @@
       "images/ps4/BloodStained-inside.JPEG",
       "images/ps4/BloodStained-back.JPEG"
     ],
-    "precio": 14.78
+    "precio": 15.13
   },
   {
     "id": 402,
@@ -2810,7 +2810,7 @@
     "imagenes": [
       "images/ps4/Starklink.jpg"
     ],
-    "precio": 7.49
+    "precio": 7.48
   },
   {
     "id": 407,
@@ -2827,7 +2827,7 @@
       "images/ps4/Cyberounk2077.JPEG",
       "images/ps4/Cyberounk2077-back.JPEG"
     ],
-    "precio": 15.54
+    "precio": 15.53
   },
   {
     "id": 408,
@@ -2844,7 +2844,7 @@
       "images/ps4/dredge.JPEG",
       "images/ps4/Dredge-BACK.JPEG"
     ],
-    "precio": 32.81
+    "precio": 17.22
   },
   {
     "id": 409,
@@ -2861,7 +2861,7 @@
       "images/ps4/driveclub.JPEG",
       "images/ps4/DriveClub-back.JPEG"
     ],
-    "precio": 6.16
+    "precio": 7.81
   },
   {
     "id": 410,
@@ -2914,7 +2914,7 @@
       "images/ps4/GTsport-inside.JPEG",
       "images/ps4/GTsport-back.JPEG"
     ],
-    "precio": 6.2
+    "precio": 6.27
   },
   {
     "id": 413,
@@ -2948,7 +2948,7 @@
       "images/ps4/hollow_knight.JPEG",
       "images/ps4/Hollow_knight-back.JPEG"
     ],
-    "precio": 23.45
+    "precio": 20.96
   },
   {
     "id": 415,
@@ -2966,7 +2966,7 @@
       "images/ps4/SW_Jedi_fallen-inside.JPEG",
       "images/ps4/SW_Jedi_fallen-back.JPEG"
     ],
-    "precio": 4.39
+    "precio": 4.3
   },
   {
     "id": 417,
@@ -3017,7 +3017,7 @@
     "imagenes": [
       "images/ps4/the_last_us.JPG"
     ],
-    "precio": 8.37
+    "precio": 6.59
   },
   {
     "id": 420,
@@ -3032,7 +3032,7 @@
     "imagenes": [
       "images/ps4/the_last_us2.JPG"
     ],
-    "precio": 8.62
+    "precio": 9.43
   },
   {
     "id": 421,
@@ -3083,7 +3083,7 @@
     "imagenes": [
       "images/ps4/red_dead_revolver2.JPG"
     ],
-    "precio": 11.7
+    "precio": 11.37
   },
   {
     "id": 424,
@@ -3098,7 +3098,7 @@
     "imagenes": [
       "images/ps4/god_of_war2018.JPG"
     ],
-    "precio": 9.53
+    "precio": 9.3
   },
   {
     "id": 425,
@@ -3113,7 +3113,7 @@
     "imagenes": [
       "images/ps4/god_of_war_ragna.JPG"
     ],
-    "precio": 20.76
+    "precio": 20.15
   },
   {
     "id": 426,
@@ -3128,7 +3128,7 @@
     "imagenes": [
       "images/ps4/titanfall2.JPG"
     ],
-    "precio": 4.97
+    "precio": 4.91
   },
   {
     "id": 427,
@@ -3143,7 +3143,7 @@
     "imagenes": [
       "images/ps4/FFXV.JPG"
     ],
-    "precio": 7.07
+    "precio": 6.35
   },
   {
     "id": 428,
@@ -3158,7 +3158,7 @@
     "imagenes": [
       "images/ps4/NBA2k15.JPG"
     ],
-    "precio": 4.95
+    "precio": 4.8
   },
   {
     "id": 429,
@@ -3188,7 +3188,7 @@
     "imagenes": [
       "images/ps4/spyro.JPG"
     ],
-    "precio": 12.47
+    "precio": 13.42
   },
   {
     "id": 431,
@@ -3203,7 +3203,7 @@
     "imagenes": [
       "images/ps4/soulcalibur6.JPG"
     ],
-    "precio": 12.76
+    "precio": 9.72
   },
   {
     "id": 432,
@@ -3342,7 +3342,7 @@
       "images/ps4/RE_remake.JPEG",
       "images/ps4/RE_remake-back.JPEG"
     ],
-    "precio": 20.5
+    "precio": 20.11
   },
   {
     "id": 440,
@@ -3359,7 +3359,7 @@
       "images/ps4/RE5.JPEG",
       "images/ps4/RE5-back.JPEG"
     ],
-    "precio": 17.2
+    "precio": 17.34
   },
   {
     "id": 441,
@@ -3376,7 +3376,7 @@
       "images/ps4/RE6.JPEG",
       "images/ps4/RE6-back.JPEG"
     ],
-    "precio": 13.32
+    "precio": 13.02
   },
   {
     "id": 442,
@@ -3462,7 +3462,7 @@
       "images/ps4/Uncharted_legacy-inside.JPEG",
       "images/ps4/Uncharted_legacy-back.JPEG"
     ],
-    "precio": 6.61
+    "precio": 6.57
   },
   {
     "id": 447,
@@ -3514,7 +3514,7 @@
       "images/ps4/Yakuza_like_dragon.JPEG",
       "images/ps4/Yakuza_like_dragon-back.JPEG"
     ],
-    "precio": 12.06
+    "precio": 12.01
   },
   {
     "id": 450,
@@ -3547,7 +3547,7 @@
     "imagenes": [
       "images/ps4/horizon_zero.JPG"
     ],
-    "precio": 6.09
+    "precio": 5.83
   },
   {
     "id": 452,
@@ -3599,7 +3599,7 @@
       "images/ps4/SombrasGuerra-inside.JPEG",
       "images/ps4/SombrasGuerra-back.JPEG"
     ],
-    "precio": 6.86
+    "precio": 6.69
   },
   {
     "id": 501,
@@ -3634,7 +3634,7 @@
       "images/ps5/Residen_Evil_Requiem.JPEG",
       "images/ps5/Residen_Evil_Requiem-back.JPEG"
     ],
-    "precio": 53.99
+    "precio": 48.77
   },
   {
     "id": 503,
@@ -3688,7 +3688,7 @@
       "images/ps5/FF_VII_Rebirth-inside.JPEG",
       "images/ps5/FF_VII_Rebirth-back.JPEG"
     ],
-    "precio": 17.81
+    "precio": 17.49
   },
   {
     "id": 506,
@@ -3706,7 +3706,7 @@
       "images/ps5/Ghost_of_Yotei-inside.JPEG",
       "images/ps5/Ghost_of_Yotei-back.JPEG"
     ],
-    "precio": 40.42
+    "precio": 40.43
   },
   {
     "id": 507,
@@ -3724,7 +3724,7 @@
       "images/ps5/YAkuza_Like_a_Dragon_Infinite_Wealth-inside.JPEG",
       "images/ps5/YAkuza_Like_a_Dragon_Infinite_Wealthback.JPEG"
     ],
-    "precio": 23.56
+    "precio": 23.57
   },
   {
     "id": 508,
@@ -3742,7 +3742,7 @@
       "images/ps5/FFXVI-inside.JPEG",
       "images/ps5/FFXVI-back.JPEG"
     ],
-    "precio": 14.7
+    "precio": 14.71
   },
   {
     "id": 509,
@@ -3777,7 +3777,7 @@
       "images/ps5/Returnal-inside.JPEG",
       "images/ps5/Returnal-back.JPEG"
     ],
-    "precio": 18.74
+    "precio": 18.95
   },
   {
     "id": 511,
@@ -3862,7 +3862,7 @@
       "images/ps5/Hell_is_US.JPEG",
       "images/ps5/Hell_is_US-back.JPEG"
     ],
-    "precio": 15.58
+    "precio": 14.43
   },
   {
     "id": 516,
@@ -3880,7 +3880,7 @@
       "images/ps5/Tomb_Raider_Remastered-side.JPEG",
       "images/ps5/Tomb_Raider_Remastered-back.JPEG"
     ],
-    "precio": 33.19
+    "precio": 33.0
   },
   {
     "id": 517,
@@ -3898,7 +3898,7 @@
       "images/ps5/Alan_Wake2-inside.JPEG",
       "images/ps5/Alan_Wake2-back.JPEG"
     ],
-    "precio": 24.78
+    "precio": 25.52
   },
   {
     "id": 518,
@@ -3916,7 +3916,7 @@
       "images/ps5/Jedi_suvirvor-insie.JPEG",
       "images/ps5/Jedi_suvirvor-back.JPEG"
     ],
-    "precio": 11.01
+    "precio": 10.18
   },
   {
     "id": 519,
@@ -3934,7 +3934,7 @@
       "images/ps5/Expedition33-inside.JPEG",
       "images/ps5/Expedition33-back.JPEG"
     ],
-    "precio": 28.28
+    "precio": 28.48
   },
   {
     "id": 520,
@@ -3952,7 +3952,7 @@
       "images/ps5/Suicide_Squad-insie.JPEG",
       "images/ps5/Suicide_Squad-back.JPEG"
     ],
-    "precio": 11.57
+    "precio": 11.56
   },
   {
     "id": 521,
@@ -3970,7 +3970,7 @@
       "images/ps5/Robocop_Rogue_city-inside.JPEG",
       "images/ps5/Robocop_Rogue_city-back.JPEG"
     ],
-    "precio": 13.13
+    "precio": 13.14
   },
   {
     "id": 522,
@@ -3987,7 +3987,7 @@
       "images/ps5/Kingdom_come_deliverance2.JPEG",
       "images/ps5/Kingdom_come_deliverance2-back.JPEG"
     ],
-    "precio": 21.94
+    "precio": 21.17
   },
   {
     "id": 523,
@@ -4056,7 +4056,7 @@
       "images/ps5/TheThauma.JPEG",
       "images/ps5/TheThauma-back.JPEG"
     ],
-    "precio": 23.92
+    "precio": 18.16
   },
   {
     "id": 528,
