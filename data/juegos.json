@@ -2708,6 +2708,30 @@
     "precio": 23.18
   },
   {
+    "id": 345,
+    "titulo": "Jericho",
+    "plataforma": "PlayStation 3",
+    "prestadoA": "",
+    "estado_filtro": "Pendiente",
+    "region": "PAL ESP",
+    "portada": "images/ps3/Jericho.JPEG",
+    "favorito": false,
+    "estado": "Buen estado general, con su manual y disco correcto",
+    "descripcion": "Clive Barker's Jericho en PS3 es un shooter de terror táctico de culto desarrollado por el estudio español MercurySteam y lanzado en 2007. Aunque recibió críticas mixtas en su estreno, hoy se valora por su atmósfera opresiva y diseño artístico único.",
+    "imagenes": [
+      "images/ps3/Jericho.JPEG",
+      "images/ps3/Jericho-inside.JPEG",
+      "images/ps3/Jericho-back.JPEG"
+    ],
+    "precio": 5.18
+  },
+
+
+
+
+
+  
+  {
     "id": 401,
     "titulo": "Bloodstained: Ritual of the Night",
     "plataforma": "PlayStation 4",
