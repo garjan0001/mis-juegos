@@ -4185,13 +4185,13 @@
     "prestadoA": "",
     "estado_filtro": "Pendiente",
     "region": "PAL ESP",
-    "portada": "images/ps5/ff_resonance.webp",
+    "portada": "images/ps5/ff_resonance.jpg",
     "favorito": false,
     "estado": "JUEGO PRECINTADO",
     "descripcion": "Final Fantasy Resonance es un RPG por turnos en estilo HD-2D de Square Enix (con Lancarse Ltd. y Team Asano / Creative Studio V) que reconstruye desde cero el primer arco narrativo de Final Fantasy Brave Exvius eliminando el sistema gacha. Salió el 22 de octubre de 2026 para PC (Steam/Xbox), PS5, Xbox Series X|S, Nintendo Switch y Nintendo Switch 2, con textos en español y voces en inglés o japonés.",
     "imagenes": [
-      "images/ps5/ff_resonance.webp",
-      "images/ps5/ff_resonance-back.webp"
+      "images/ps5/ff_resonance.jpg",
+      "images/ps5/ff_resonance-back.jpg"
     ],
     "precio": 25.0
   },
